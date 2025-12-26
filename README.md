@@ -30,8 +30,8 @@ An intelligent conversational AI system designed to transform pre-owned car deal
 
 ### 1. Clone Repository
 ```bash
-git clone <repository-url>
-cd Agentic_project
+git clone https://github.com/abuzaresque/automotive-rag-agent.git
+cd automotive-rag-agent
 ```
 
 ### 2. Install Dependencies
