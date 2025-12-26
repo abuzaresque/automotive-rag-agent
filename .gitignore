@@ -1,0 +1,29 @@
+# --- Secrets & Environment Variables (CRITICAL) ---
+.env
+.env.local
+__pycache__/
+*.pyc
+
+# --- Virtual Environment ---
+venv/
+.venv/
+env/
+
+# --- Generated Data & Logs (Do not upload runtime data) ---
+Orders_Database.xlsx
+Shortlisted_Cars.xlsx
+Final_Agent_Benchmark.csv
+evaluation_report.csv
+*.log
+
+# --- Large Data Files & Indexes ---
+# It is best practice NOT to upload binary indexes
+faiss_car_index/
+
+# --- IDE Settings (Optional) ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Streamlit ---
+.streamlit/secrets.toml
